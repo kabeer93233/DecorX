@@ -103,9 +103,12 @@ export const Cart = () => {
               </div>
             </div>
 
-            <button className="w-full bg-stone-900 text-white py-4 rounded-full font-bold hover:bg-orange-500 transition-colors shadow-lg flex items-center justify-center gap-2">
+            <Link 
+              to="/checkout"
+              className="w-full bg-stone-900 text-white py-4 rounded-full font-bold hover:bg-orange-500 transition-colors shadow-lg flex items-center justify-center gap-2"
+            >
               Checkout <ArrowRight className="h-5 w-5" />
-            </button>
+            </Link>
             
             <p className="text-xs text-stone-400 text-center mt-4">
                Secure Checkout - SSL Encrypted

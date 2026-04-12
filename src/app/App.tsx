@@ -11,6 +11,9 @@ import { About } from '../pages/About';
 import { Contact } from '../pages/Contact';
 import { Login } from '../pages/Login';
 import { Signup } from '../pages/Signup';
+import { AIPreview } from '../pages/AIPreview';
+import { Checkout } from '../pages/Checkout';
+import { Profile } from '../pages/Profile';
 import "slick-carousel/slick/slick.css"; 
 import "slick-carousel/slick/slick-theme.css";
 
@@ -39,6 +42,9 @@ const App = () => {
             <Route path="/contact" element={<Contact />} />
             <Route path="/login" element={<Login />} />
             <Route path="/signup" element={<Signup />} />
+            <Route path="/ai-preview" element={<AIPreview />} />
+            <Route path="/checkout" element={<Checkout />} />
+            <Route path="/profile" element={<Profile />} />
           </Routes>
         </Layout>
       </ShopProvider>

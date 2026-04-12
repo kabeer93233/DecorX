@@ -11,6 +11,8 @@ export const products: Product[] = [
     description: 'A comfortable and stylish blue armchair, perfect for any living room.',
     rating: 5,
     isNew: true,
+    width: 85,
+    height: 95,
   },
   {
     id: '2',
@@ -20,6 +22,8 @@ export const products: Product[] = [
     image: 'https://images.unsplash.com/photo-1603192399946-8bbb0703cfc4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBncmV5JTIwc29mYSUyMGxpdmluZyUyMHJvb20lMjBpbnRlcmlvcnxlbnwxfHx8fDE3NzAyODg1MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080',
     description: 'Minimalist grey sofa with premium fabric upholstery.',
     rating: 4.5,
+    width: 220,
+    height: 85,
   },
   {
     id: '3',
@@ -29,6 +33,8 @@ export const products: Product[] = [
     image: 'https://images.unsplash.com/photo-1620954799930-76530e07ea5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3b29kZW4lMjBkaW5pbmclMjB0YWJsZSUyMG1vZGVybiUyMG1pbmltYWxpc3QlMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MXx8fHwxNzcwMjg4NTA2fDA&ixlib=rb-4.1.0&q=80&w=1080',
     description: 'Solid wood dining table with a sleek modern design.',
     rating: 4.8,
+    width: 180,
+    height: 75,
   },
   {
     id: '4',
@@ -38,6 +44,8 @@ export const products: Product[] = [
     image: 'https://images.unsplash.com/photo-1449247709967-d4461a6a6103?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB3b29kZW4lMjBzdG9vbCUyMG1pbmltYWxpc3QlMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MXx8fHwxNzcwMjg4NTA2fDA&ixlib=rb-4.1.0&q=80&w=1080',
     description: 'Versatile wooden stool that can be used as a side table or extra seating.',
     rating: 4.2,
+    width: 45,
+    height: 45,
   },
   {
     id: '5',
@@ -47,6 +55,8 @@ export const products: Product[] = [
     image: 'https://images.unsplash.com/photo-1765282745950-99c5abe761f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBmbG9vciUyMGxhbXAlMjBtaW5pbWFsaXN0JTIwd2hpdGUlMjBiYWNrZ3JvdW5kfGVufDF8fHx8MTc3MDI4ODUwN3ww&ixlib=rb-4.1.0&q=80&w=1080',
     description: 'Elegant floor lamp to brighten up your reading corner.',
     rating: 4.6,
+    width: 35,
+    height: 165,
   },
   {
     id: '6',
@@ -57,6 +67,8 @@ export const products: Product[] = [
     image: 'https://images.unsplash.com/photo-1758523907019-9ee0ce38f822?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB3b29kZW4lMjBjaGFpciUyMG1pbmltYWxpc3QlMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MXx8fHwxNzcwMjg4NTA3fDA&ixlib=rb-4.1.0&q=80&w=1080',
     description: 'Classic wooden chair with a modern twist.',
     rating: 4.7,
+    width: 70,
+    height: 100,
   },
   {
     id: '7',
@@ -67,6 +79,8 @@ export const products: Product[] = [
     description: 'Beautiful ceramic vases for your fresh flowers.',
     rating: 4.9,
     isNew: true,
+    width: 25,
+    height: 40,
   }
 ];
 
@@ -83,7 +97,7 @@ export const testimonials: Testimonial[] = [
     id: '1',
     name: 'Matias',
     role: 'New York',
-    image: 'https://images.unsplash.com/photo-1653674136728-a24982136e60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMG9mJTIwYSUyMGhhcHB5JTIwbWFuJTIwcHJvZmlsZSUyMHBpY3R1cmV8ZW58MXx8fHwxNzcwMjg4NTA3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://images.unsplash.com/photo-1615109398623-88346a601842?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     text: "Excellent quality furniture and great customer service. Highly recommended!",
     rating: 5,
   },
@@ -99,7 +113,7 @@ export const testimonials: Testimonial[] = [
     id: '3',
     name: 'John',
     role: 'Chicago',
-    image: 'https://images.unsplash.com/photo-1653674136728-a24982136e60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMG9mJTIwYSUyMGhhcHB5JTIwbWFuJTIwcHJvZmlsZSUyMHBpY3R1cmV8ZW58MXx8fHwxNzcwMjg4NTA3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     text: "The best furniture store I've shopped at. Quality is outstanding.",
     rating: 5,
   },

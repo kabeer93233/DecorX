@@ -15,8 +15,10 @@ export const Navbar = () => {
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Shop', path: '/shop' },
+    { name: 'AI Decor', path: '/ai-preview' },
     { name: 'About', path: '/about' },
     { name: 'Contact', path: '/contact' },
+    { name: 'Profile', path: '/profile' },
   ];
 
   return (

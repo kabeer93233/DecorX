@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { Minus, Plus, ShoppingCart, Star, Heart, ArrowLeft, Truck, RotateCw, ShieldCheck } from 'lucide-react';
+import { Minus, Plus, ShoppingCart, Star, Heart, ArrowLeft, Truck, RotateCw, ShieldCheck, Sparkles } from 'lucide-react';
 import { products } from '../data/products';
 import { useShop } from '../context/ShopContext';
 import { ProductCard } from '../components/ui/ProductCard';
@@ -105,6 +105,15 @@ export const ProductDetails = () => {
                 <span>30 Day Money Back Guarantee</span>
              </div>
           </div>
+
+          {/* Try In My Room Button */}
+          <Link
+            to={`/ai-preview?productId=${product.id}`}
+            className="flex items-center justify-center gap-3 w-full py-4 px-8 mb-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-bold rounded-full shadow-xl hover:shadow-2xl hover:from-purple-600 hover:to-pink-600 transition-all transform hover:-translate-y-1"
+          >
+            <Sparkles className="h-6 w-6" />
+            Try In My Room (AI Preview)
+          </Link>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-8">
             <div className="flex items-center border border-stone-300 rounded-full px-4 py-3 sm:w-auto w-full justify-between">

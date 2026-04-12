@@ -58,11 +58,11 @@ export const About = () => {
       <div>
          <SectionHeading title="Meet The Team" />
          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
-            {[1, 2, 3, 4].map((i) => (
+            {[1, 2, 3].map((i) => (
                <div key={i} className="group">
                   <div className="aspect-[3/4] rounded-2xl overflow-hidden mb-4 bg-stone-200">
                      <img 
-                       src={`https://images.unsplash.com/photo-${i === 1 ? '1653674136728-a24982136e60' : i === 2 ? '1634552516330-ab1ccc0f605e' : i === 3 ? '1653674136728-a24982136e60' : '1634552516330-ab1ccc0f605e'}?auto=format&fit=crop&q=80&w=600`} 
+                       src={`https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D`} 
                        alt="Team Member" 
                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                      />

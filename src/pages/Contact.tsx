@@ -59,7 +59,7 @@ export const Contact = () => {
                  className="w-full h-full object-cover opacity-60"
               />
               <div className="absolute inset-0 flex items-center justify-center">
-                 <span className="bg-white/80 px-4 py-2 rounded-full font-bold text-stone-900">Map Integration Placeholder</span>
+                 {/* <span className="bg-white/80 px-4 py-2 rounded-full font-bold text-stone-900">Map Integration Placeholder</span> */}
               </div>
            </div>
         </div>
